@@ -1,0 +1,6 @@
+{
+  "name": "Gharelu Budget Pro",
+  "description": "A calm, practical household expense ledger and month-end financial review workbook designed for women to track daily expenses, bills, category budgets, and savings.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
